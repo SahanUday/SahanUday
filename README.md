@@ -14,6 +14,8 @@ Passionate about integrating **AI with real-world systems (IoT, Web, Edge AI, Cl
 
 ## 🤝 Connect with Me  
 
+🌐 **Website:** [Sahan Udayanga – sahanuday.work](https://sahanuday.work)
+
 <div align="left">
   <a href="mailto:sahanudayangaof@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="55" height="40" /></a>
   <a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="40" /></a>
