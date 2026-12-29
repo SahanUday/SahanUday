@@ -2,13 +2,15 @@
 
 I build AI agents and applications. Final-year Electrical Engineering (Control and Automation) undergraduate at the University of Moratuwa, Sri Lanka. Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
 
-<a href="https://sahanuday.work"><img src="icons/website.svg" width="40" height="40" alt="Website" title="Website"></a>
-<a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="icons/linkedin.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>
-<a href="https://huggingface.co/sahanuday"><img src="icons/huggingface.svg" width="40" height="40" alt="Hugging Face" title="Hugging Face"></a>
-<a href="https://www.kaggle.com/sahanudayanga"><img src="icons/kaggle.svg" width="40" height="40" alt="Kaggle" title="Kaggle"></a>
-<a href="https://medium.com/@sahanudayangaof"><img src="icons/medium.svg" width="40" height="40" alt="Medium" title="Medium"></a>
-<a href="https://discord.com/users/1147055083016691752"><img src="icons/discord.svg" width="40" height="40" alt="Discord" title="Discord"></a>
+<p>
+<a href="https://sahanuday.work"><img src="icons/website.svg" width="40" height="40" alt="Website" title="Website"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="icons/linkedin.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://huggingface.co/sahanuday"><img src="icons/huggingface.svg" width="40" height="40" alt="Hugging Face" title="Hugging Face"></a>&nbsp;&nbsp;
+<a href="https://www.kaggle.com/sahanudayanga"><img src="icons/kaggle.svg" width="40" height="40" alt="Kaggle" title="Kaggle"></a>&nbsp;&nbsp;
+<a href="https://medium.com/@sahanudayangaof"><img src="icons/medium.svg" width="40" height="40" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
+<a href="https://discord.com/users/1147055083016691752"><img src="icons/discord.svg" width="40" height="40" alt="Discord" title="Discord"></a>&nbsp;&nbsp;
 <a href="mailto:contact@sahanuday.work"><img src="icons/email.svg" width="40" height="40" alt="Email" title="Email"></a>
+</p>
 
 ## Contributions
 
@@ -48,11 +50,34 @@ I build AI agents and applications. Final-year Electrical Engineering (Control a
 ## Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=py,ts,cpp,pytorch,tensorflow,sklearn" height="40" alt="py, ts, cpp, pytorch, tensorflow, sklearn">
-<br>
-<img src="https://skillicons.dev/icons?i=react,fastapi,flask,flutter,firebase,docker" height="40" alt="react, fastapi, flask, flutter, firebase, docker">
-<br>
-<img src="https://skillicons.dev/icons?i=git,arduino,matlab" height="40" alt="git, arduino, matlab">
+<b>Languages</b><br><br>
+<img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++" title="C++">
+</p>
+
+<p>
+<b>AI and machine learning</b><br><br>
+<img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn">
+</p>
+
+<p>
+<b>Web and mobile</b><br><br>
+<img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="Flask" title="Flask">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=flutter" width="44" height="44" alt="Flutter" title="Flutter">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase" title="Firebase">
+</p>
+
+<p>
+<b>Embedded and tooling</b><br><br>
+<img src="https://skillicons.dev/icons?i=arduino" width="44" height="44" alt="Arduino" title="Arduino">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=matlab" width="44" height="44" alt="MATLAB" title="MATLAB">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git">
 </p>
 
 Also: Jac, byLLM, MCP, ESP32, PlatformIO
