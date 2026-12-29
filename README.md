@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://sahanuday.work"><img src="icons/website.svg" width="40" height="40" alt="Website" title="Website"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="icons/linkedin.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/sahanudayanga/"><img src="icons/linkedin.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;
 <a href="https://huggingface.co/sahanuday"><img src="icons/huggingface.svg" width="40" height="40" alt="Hugging Face" title="Hugging Face"></a>&nbsp;&nbsp;
 <a href="https://www.kaggle.com/sahanudayanga"><img src="icons/kaggle.svg" width="40" height="40" alt="Kaggle" title="Kaggle"></a>&nbsp;&nbsp;
 <a href="https://medium.com/@sahanudayangaof"><img src="icons/medium.svg" width="40" height="40" alt="Medium" title="Medium"></a>&nbsp;&nbsp;
