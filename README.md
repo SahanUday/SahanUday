@@ -9,7 +9,7 @@ I build AI agents and applications. I'm a final-year Electrical Engineering (Con
 ## Featured projects
 
 - **[ProtoMCP](https://github.com/SahanUday/ProtoMCP)**: a browser playground for testing and debugging Model Context Protocol (MCP) servers, with an AI agent mode. I designed and built it. [Live app](https://protomcp.sahanuday.work) · [Write-up](https://sahanuday.work/projects/protomcp)
-- **[JacHammer Docs](https://sahanuday.work/projects/jachammer-docs)**: the documentation platform and AI assistant I built at Jaseci Labs. [Live docs](https://docs.jachammer.ai/introduction/welcome)
+- **[JacHammer Docs](https://sahanuday.work/projects/jachammer-docs)**: the documentation platform and AI assistant I built at Jaseci Labs.
 - **[Autonomous maze solver](https://github.com/SahanUday/maze-solver)**: an Arduino Mega robot that explores a maze, saves the map and drives the quickest route it found. Team of three, 1st runner-up of 7 teams. [Write-up](https://sahanuday.work/projects/maze-solver)
 - **Final-year project (in progress)**: a team of three deploying a vision-language-action model on a Jetson Orin Nano to control an SO-101 robot arm.
 
