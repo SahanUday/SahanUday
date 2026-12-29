@@ -60,10 +60,6 @@ Also: <a href="https://github.com/SahanUday/Smart-AC-Control-System">Smart AC co
 </picture>
 </p>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SahanUday&hide_border=true&area=true&theme=github-compact"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SahanUday&hide_border=true&area=true&theme=github-light" alt="Contributions over the last month" width="98%"></picture>
-</p>
-
 <br>
 
 <h2 align="center">Languages &amp; Tools</h2>
