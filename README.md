@@ -1,97 +1,33 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=4000&pause=500&color=2190e4&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hi,+I'm+Sahan+Udayanga!;AI+%26+ML+Enthusiast+from+Sri+Lanka;Building+Smart+AI-Powered+Apps;Exploring+LLMs+and+NLP+Deeply" alt="Typing Animation" />  
-</p>
+# Hi, I'm Sahan Udayanga
 
----
+I build AI agents and applications. I'm a final-year Electrical Engineering (Control and Automation Engineering) undergraduate at the University of Moratuwa, Sri Lanka, and a co-founder of [Komn Labs](https://komnlabs.com). From November 2025 to December 2026 I worked at Jaseci Labs, first as an AI Engineering Intern and then as an Associate Software Engineer (AI/ML).
 
-## About Me  
+**Website:** [sahanuday.work](https://sahanuday.work)
 
-I’m currently diving deep into **Machine Learning, Deep Learning, NLP, and LLMs**  
-Open to collaborate on **AI, Cloud, and Web Development projects**  
-Passionate about integrating **AI with real-world systems (IoT, Web, Edge AI, Cloud)**  
+[LinkedIn](https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/) · [Medium](https://medium.com/@sahanudayangaof) · [Kaggle](https://www.kaggle.com/sahanudayanga) · [Hugging Face](https://huggingface.co/sahanuday) · [HackerRank](https://www.hackerrank.com/profile/Zeki_) · [Email](mailto:contact@sahanuday.work)
 
----
+## Featured projects
 
-## 🤝 Connect with Me  
+- **[ProtoMCP](https://github.com/SahanUday/ProtoMCP)**: a browser playground for testing and debugging Model Context Protocol (MCP) servers, with an AI agent mode. I designed and built it. [Live app](https://protomcp.sahanuday.work) · [Write-up](https://sahanuday.work/projects/protomcp)
+- **[JacHammer Docs](https://sahanuday.work/projects/jachammer-docs)**: the documentation platform and AI assistant I built at Jaseci Labs. [Live docs](https://docs.jachammer.ai/introduction/welcome)
+- **[Autonomous maze solver](https://github.com/SahanUday/maze-solver)**: an Arduino Mega robot that explores a maze, saves the map and drives the quickest route it found. Team of three, 1st runner-up of 7 teams. [Write-up](https://sahanuday.work/projects/maze-solver)
+- **Final-year project (in progress)**: a team of three deploying a vision-language-action model on a Jetson Orin Nano to control an SO-101 robot arm.
 
-🌐 **Website:** [Sahan Udayanga – sahanuday.work](https://sahanuday.work)
+## More projects
 
-<div align="left">
-  <a href="mailto:sahanudayangaof@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="55" height="40" /></a>
-  <a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="55" height="40" /></a>
-  <a href="https://www.hackerrank.com/profile/Zeki_" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/hackerrank/default.svg" width="55" height="40" alt="hackerrank logo"  />
-  </a>
-  <a href="https://medium.com/@sahanudayangaof" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="55" height="40" alt="medium logo"  />
-  </a>
-  <a href="https://discord.com/users/1147055083016691752" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="55" height="40" alt="discord logo"  />
-  </a>
-</div>
+- [Smart AC Control System](https://github.com/SahanUday/Smart-AC-Control-System): group project for AC control with occupancy detection. My work includes the [temperature prediction system](https://github.com/SahanUday/AI-Powered-AC-Temperature-Prediction-System).
+- [Codebase Genius](https://github.com/SahanUday/Codebase-Genius): turns a GitHub repository into a beginner-friendly tutorial.
+- [SteamNoodles feedback agent](https://github.com/SahanUday/steamnoodles-feedback-agent-Sahan_Udayanga): analyses restaurant customer feedback and drafts replies.
+- [Command-controlled LED system](https://github.com/SahanUday/Intelligent-Command-Control-System): controls LEDs from text commands in English, Sinhala or Singlish, built with Jac and Gemini.
+- [Vocabulary Trainer](https://github.com/SahanUday/Vocabulary-Trainer): a team-built word game that gives AI hints.
 
----
+## Writing
 
-## 🚀 Featured AI & IoT Projects  
+- [Parallel LLM Calls with byllm](https://medium.com/@sahanudayangaof/parallel-llm-calls-with-byllm-174ccd9b8006)
+- [Jac obj Secrets Revealed: Understanding has, init, and postinit the Right Way](https://medium.com/@sahanudayangaof/jac-obj-secrets-revealed-understanding-has-init-and-postinit-the-right-way-87f159a971b6)
 
-### 🔹 AI-Powered Applications
-- 🧠 **Quiz Generator** – Generates dynamic quizzes from any text using **Gemini API**  
-- 📖 **Vocabulary Trainer** – Provides hints when wrong answers are given, powered by **LLM reasoning**  
-- 📚 **Repo-to-Tutorial** – Transforms any GitHub repo into beginner-friendly tutorials automatically  
+## Tools I use
 
-### 🔹 Intelligent IoT Systems
-- 💡 **Voice + NLP LED Controller** – IoT system with **Jac Language, Gemini AI, ESP32, Streamlit**  
-- 🌡️ **Smart AC Control** – AI-based **temperature optimization + CV occupancy detection** for efficient cooling  
-
-### 🔹 Real-World AI Solutions
-- 🍜 **Customer Feedback Agent** – AI system for **sentiment/emotion/urgency analysis**, automated responses & dashboards for SteamNoodles  
-
----
-
-## 🛠️ Languages & Tools  
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo" />
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="40" />
-  <img src="https://skillicons.dev/icons?i=javascript,react,nextjs,nodejs" height="40" />
-  <img src="https://skillicons.dev/icons?i=streamlit,docker,aws" height="40" />
-  <img src="https://skillicons.dev/icons?i=mongodb,git,github,vscode" height="40" />
-  <img src="https://skillicons.dev/icons?i=raspberrypi,arduino" height="40" />
-</div>
-
----
-
-## 📂 More Projects  
-
-### 💻 Web & Software Development  
-- **TaskMaster** – Real-time task manager (React, Node.js, MongoDB)  
-- **Portfolio 2.0** – Personal portfolio (Next.js, Tailwind CSS)  
-- **E-Commerce Platform** – MERN stack with payments  
-
-### 🤖 Machine Learning & AI  
-- **AI-Image-Classifier** – PyTorch-based image classification  
-- **Sentiment Analyzer** – TensorFlow model for social media sentiment  
-- **ChatBot Pro** – NLP chatbot for customer support  
-
-### 📖 Module Repositories  
-- [Web Development](https://github.com/SahanUdayanga/Web-Development)  
-- [Machine Learning](https://github.com/SahanUdayanga/Machine-Learning)  
-- [Cloud Computing](https://github.com/SahanUdayanga/Cloud-Computing)  
-
----
-
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SahanUday&show_icons=true&locale=en&theme=chartreuse-dark" alt="GitHub Stats" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SahanUday&theme=chartreuse-dark&hide_border=true" alt="GitHub Streak" height="160" />
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SahanUday&theme=chartreuse-dark&layout=compact" alt="Top Languages" />
-</p>
-
----
-
-<p align="center">
-  <b>✨ Thanks for visiting my profile! Let’s build the future of AI together ✨</b>
-</p>
+- **AI and agents:** byLLM, Model Context Protocol, OpenAI API, Gemini
+- **Languages:** Python, Jac, TypeScript, C++
+- **Embedded and control:** Arduino, ESP32, PlatformIO, MATLAB, Simulink
