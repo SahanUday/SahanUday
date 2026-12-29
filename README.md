@@ -1,9 +1,5 @@
-<h1 align="center">Sahan Udayanga</h1>
-
 <p align="center">
-  I build AI agents and applications.<br>
-  Final-year Electrical Engineering (Control and Automation) undergraduate, University of Moratuwa, Sri Lanka.<br>
-  Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Sahan Udayanga. Electrical Engineering undergraduate, University of Moratuwa. AI agents, robotics and open source." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -16,81 +12,59 @@
 <a href="mailto:contact@sahanuday.work"><img src="icons/email.svg" width="40" height="40" alt="Email" title="Email"></a>
 </p>
 
+<p align="center">
+I build AI agents and applications, and I contribute to the Jac programming language.<br>
+Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
+</p>
+
+<br>
+
+<h2 align="center">Featured work</h2>
+
+<p align="center">
+<a href="https://github.com/SahanUday/ProtoMCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-protomcp-dark.svg"><img src="assets/project-protomcp-light.svg" alt="ProtoMCP" width="49%"></picture></a>
+<a href="https://sahanuday.work/projects/jachammer-docs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jachammer-docs-dark.svg"><img src="assets/project-jachammer-docs-light.svg" alt="JacHammer Docs" width="49%"></picture></a>
+<a href="https://github.com/SahanUday/maze-solver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-maze-solver-dark.svg"><img src="assets/project-maze-solver-light.svg" alt="Autonomous maze solver" width="49%"></picture></a>
+<a href="https://sahanuday.work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-robot-arm-dark.svg"><img src="assets/project-robot-arm-light.svg" alt="Robot arm control" width="49%"></picture></a>
+</p>
+
+<p align="center">
+Also: <a href="https://github.com/SahanUday/Smart-AC-Control-System">Smart AC control</a> · <a href="https://github.com/SahanUday/Codebase-Genius">Codebase Genius</a> · <a href="https://github.com/SahanUday/steamnoodles-feedback-agent-Sahan_Udayanga">Feedback agent</a>
+</p>
+
+<br>
+
 <h2 align="center">Contributions</h2>
 
-<h3 align="center"><img src="https://github.com/jaseci-labs.png?size=48" width="22" alt=""> Jaseci Labs</h3>
-
 <p align="center">
-  <a href="https://github.com/jaseci-labs/jac"><b>jac</b></a> &nbsp;<a href="https://github.com/jaseci-labs/jac/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3Ajaseci-labs%2Fjac%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  The Jac language: byLLM, the MCP server and hot reloading
+<a href="https://github.com/jaseci-labs/jac/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jac-dark.svg"><img src="assets/repo-jac-light.svg" alt="jaseci-labs/jac" width="49%"></picture></a>
+<a href="https://github.com/jaseci-labs/jasketch/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jasketch-dark.svg"><img src="assets/repo-jasketch-light.svg" alt="jaseci-labs/jasketch" width="49%"></picture></a>
+<a href="https://github.com/jaseci-labs/jac-mcp-playground/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jac-mcp-playground-dark.svg"><img src="assets/repo-jac-mcp-playground-light.svg" alt="jaseci-labs/jac-mcp-playground" width="49%"></picture></a>
+<a href="https://github.com/jaseci-labs/jac-shadcn/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-jac-shadcn-dark.svg"><img src="assets/repo-jac-shadcn-light.svg" alt="jaseci-labs/jac-shadcn" width="49%"></picture></a>
+<a href="https://github.com/Komn-Labs/voltipal/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-voltipal-dark.svg"><img src="assets/repo-voltipal-light.svg" alt="Komn-Labs/voltipal" width="49%"></picture></a>
+<a href="https://github.com/Komn-Labs/monopoly-game/pulls?q=is%3Apr+is%3Amerged+author%3ASahanUday"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-monopoly-game-dark.svg"><img src="assets/repo-monopoly-game-light.svg" alt="Komn-Labs/monopoly-game" width="49%"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/jaseci-labs/jasketch"><b>jasketch</b></a> &nbsp;<a href="https://github.com/jaseci-labs/jasketch/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3Ajaseci-labs%2Fjasketch%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  Sketching tool: AI chat agent, live collaboration, MCP
-</p>
-
-<p align="center">
-  <a href="https://github.com/jaseci-labs/jac-mcp-playground"><b>jac-mcp-playground</b></a> &nbsp;<a href="https://github.com/jaseci-labs/jac-mcp-playground/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3Ajaseci-labs%2Fjac-mcp-playground%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  MCP playground that became ProtoMCP
-</p>
-
-<p align="center">
-  <a href="https://github.com/jaseci-labs/jac-shadcn"><b>jac-shadcn</b></a> &nbsp;<a href="https://github.com/jaseci-labs/jac-shadcn/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3Ajaseci-labs%2Fjac-shadcn%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  UI components for Jac
-</p>
-
-<h3 align="center"><img src="https://github.com/Komn-Labs.png?size=48" width="22" alt=""> Komn Labs</h3>
-
-<p align="center">
-  <a href="https://github.com/Komn-Labs/voltipal"><b>voltipal</b></a> &nbsp;<a href="https://github.com/Komn-Labs/voltipal/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3AKomn-Labs%2Fvoltipal%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  Arduino and ESP32 testing from a phone
-</p>
-
-<p align="center">
-  <a href="https://github.com/Komn-Labs/monopoly-game"><b>monopoly-game</b></a> &nbsp;<a href="https://github.com/Komn-Labs/monopoly-game/pulls?q=is%3Apr%20is%3Amerged%20author%3ASahanUday"><img src="https://img.shields.io/github/issues-search?query=repo%3AKomn-Labs%2Fmonopoly-game%20is%3Apr%20is%3Amerged%20author%3ASahanUday&label=merged%20PRs&color=2ea44f" alt="merged pull requests" align="middle"></a><br>
-  Spinit, a multiplayer board game in the browser
-</p>
-
-<h2 align="center">Featured projects</h2>
-
-<p align="center">
-  <a href="https://github.com/SahanUday/ProtoMCP"><b>ProtoMCP</b></a> · <a href="https://protomcp.sahanuday.work">live</a><br>
-  Test and debug MCP servers in the browser
-</p>
-
-<p align="center">
-  <a href="https://sahanuday.work/projects/jachammer-docs"><b>JacHammer Docs</b></a><br>
-  Documentation platform with an AI assistant, built at Jaseci Labs
-</p>
-
-<p align="center">
-  <a href="https://github.com/SahanUday/maze-solver"><b>Maze solver</b></a><br>
-  Autonomous Arduino robot, 1st runner-up of 7 teams
-</p>
-
-<p align="center">
-  <b>Robot arm control</b><br>
-  Final-year team project: a vision-language-action model on a Jetson Orin Nano
-</p>
-
-<p align="center">
-  <a href="https://github.com/SahanUday/Smart-AC-Control-System"><b>Smart AC control</b></a><br>
-  IoT group project with temperature prediction and occupancy detection
-</p>
+<br>
 
 <h2 align="center">Activity</h2>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SahanUday&theme=github-dark-blue">
-  <img src="https://streak-stats.demolab.com/?user=SahanUday&theme=default" alt="Contribution streak" height="170">
+  <img src="https://streak-stats.demolab.com/?user=SahanUday&theme=default" alt="Contribution streak" height="165">
 </picture>&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SahanUday&theme=github_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SahanUday&theme=github" alt="Languages across my repositories" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SahanUday&theme=github" alt="Languages across my repositories" height="165">
 </picture>
 </p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=SahanUday&hide_border=true&area=true&theme=github-compact"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SahanUday&hide_border=true&area=true&theme=github-light" alt="Contributions over the last month" width="98%"></picture>
+</p>
+
+<br>
 
 <h2 align="center">Languages &amp; Tools</h2>
 
