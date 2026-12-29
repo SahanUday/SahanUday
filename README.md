@@ -10,7 +10,7 @@ I build AI agents and applications. Final-year Electrical Engineering (Control a
 <a href="https://discord.com/users/1147055083016691752"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="mailto:contact@sahanuday.work"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-## Open source
+## Contributions
 
 ### <img src="https://github.com/jaseci-labs.png?size=48" width="22" alt=""> Jaseci Labs
 
