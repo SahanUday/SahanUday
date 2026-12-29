@@ -36,48 +36,47 @@ I build AI agents and applications. Final-year Electrical Engineering (Control a
 
 ## Activity
 
-<p>
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SahanUday&theme=github-dark-blue">
   <img src="https://streak-stats.demolab.com/?user=SahanUday&theme=default" alt="Contribution streak" height="170">
-</picture>
+</picture>&nbsp;&nbsp;
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SahanUday&theme=github_dark">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SahanUday&theme=github" alt="Languages across my repositories" height="170">
 </picture>
 </p>
 
-## Tools
+## Languages & Tools
 
 <p>
-<b>Languages</b><br><br>
 <img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="Python" title="Python">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++" title="C++">
-</p>
-
-<p>
-<b>AI and machine learning</b><br><br>
+<img src="https://skillicons.dev/icons?i=javascript" width="44" height="44" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=cpp" width="44" height="44" alt="C++" title="C++">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=pytorch" width="44" height="44" alt="PyTorch" title="PyTorch">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=tensorflow" width="44" height="44" alt="TensorFlow" title="TensorFlow">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="scikit-learn" title="scikit-learn">
-</p>
-
-<p>
-<b>Web and mobile</b><br><br>
+<br><br>
 <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="Next.js" title="Next.js">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="Node.js" title="Node.js">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=fastapi" width="44" height="44" alt="FastAPI" title="FastAPI">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="Flask" title="Flask">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=flutter" width="44" height="44" alt="Flutter" title="Flutter">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase" title="Firebase">
-</p>
-
-<p>
-<b>Embedded and tooling</b><br><br>
-<img src="https://skillicons.dev/icons?i=arduino" width="44" height="44" alt="Arduino" title="Arduino">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=matlab" width="44" height="44" alt="MATLAB" title="MATLAB">&nbsp;&nbsp;
+<img src="icons/streamlit.svg" width="44" height="44" alt="Streamlit" title="Streamlit">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=flutter" width="44" height="44" alt="Flutter" title="Flutter">
+<br><br>
+<img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase" title="Firebase">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=mongodb" width="44" height="44" alt="MongoDB" title="MongoDB">&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="Docker" title="Docker">&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git">
+<img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=github" width="44" height="44" alt="GitHub" title="GitHub">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=vscode" width="44" height="44" alt="VS Code" title="VS Code">
+<br><br>
+<img src="https://skillicons.dev/icons?i=raspberrypi" width="44" height="44" alt="Raspberry Pi" title="Raspberry Pi">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=arduino" width="44" height="44" alt="Arduino" title="Arduino">&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=matlab" width="44" height="44" alt="MATLAB" title="MATLAB">
 </p>
 
 Also: Jac, byLLM, MCP, ESP32, PlatformIO
