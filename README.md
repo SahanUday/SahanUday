@@ -2,13 +2,13 @@
 
 I build AI agents and applications. Final-year Electrical Engineering (Control and Automation) undergraduate at the University of Moratuwa, Sri Lanka. Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
 
-<a href="https://sahanuday.work"><img src="https://img.shields.io/badge/Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
-<a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAyLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnpNNS4zNCA3LjQzYTIuMDYgMi4wNiAwIDEgMSAwLTQuMTMgMi4wNiAyLjA2IDAgMCAxIDAgNC4xM3pNNy4xMiAyMC40NUgzLjU2VjloMy41NnoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"></a>
-<a href="https://huggingface.co/sahanuday"><img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
-<a href="https://www.kaggle.com/sahanudayanga"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://medium.com/@sahanudayangaof"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-<a href="https://discord.com/users/1147055083016691752"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-<a href="mailto:contact@sahanuday.work"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://sahanuday.work"><img src="icons/website.svg" width="40" height="40" alt="Website" title="Website"></a>
+<a href="https://www.linkedin.com/in/sahan-udayanga-6b7aa927a/"><img src="icons/linkedin.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>
+<a href="https://huggingface.co/sahanuday"><img src="icons/huggingface.svg" width="40" height="40" alt="Hugging Face" title="Hugging Face"></a>
+<a href="https://www.kaggle.com/sahanudayanga"><img src="icons/kaggle.svg" width="40" height="40" alt="Kaggle" title="Kaggle"></a>
+<a href="https://medium.com/@sahanudayangaof"><img src="icons/medium.svg" width="40" height="40" alt="Medium" title="Medium"></a>
+<a href="https://discord.com/users/1147055083016691752"><img src="icons/discord.svg" width="40" height="40" alt="Discord" title="Discord"></a>
+<a href="mailto:contact@sahanuday.work"><img src="icons/email.svg" width="40" height="40" alt="Email" title="Email"></a>
 
 ## Contributions
 
