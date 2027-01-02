@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Sahan Udayanga. Electrical Engineering undergraduate, University of Moratuwa. AI agents, robotics and open source." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Sahan Udayanga. Electrical Engineering undergraduate, University of Moratuwa. Embedded AI, robotics, automation and open source." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -13,8 +13,9 @@
 </p>
 
 <p align="center">
-I build AI agents and applications, and I contribute to the Jac programming language.<br>
-Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
+I work on embedded AI, robotics and automation.<br>
+In our final-year project I work mainly on training a vision-language-action model and deploying it on a Jetson Orin Nano.<br>
+Previously Associate Software Engineer (AI/ML) at Jaseci Labs. I also contribute to the Jac programming language.
 </p>
 
 <br>
@@ -22,10 +23,10 @@ Previously Associate Software Engineer (AI/ML) at Jaseci Labs.
 <h2 align="center">Featured work</h2>
 
 <p align="center">
+<a href="https://github.com/SahanUday/maze-solver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-maze-solver-dark.svg"><img src="assets/project-maze-solver-light.svg" alt="Autonomous maze solver" width="49%"></picture></a>
+<a href="https://sahanuday.work/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-robot-arm-dark.svg"><img src="assets/project-robot-arm-light.svg" alt="Robot arm control" width="49%"></picture></a>
 <a href="https://github.com/SahanUday/ProtoMCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-protomcp-dark.svg"><img src="assets/project-protomcp-light.svg" alt="ProtoMCP" width="49%"></picture></a>
 <a href="https://sahanuday.work/projects/jachammer-docs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-jachammer-docs-dark.svg"><img src="assets/project-jachammer-docs-light.svg" alt="JacHammer Docs" width="49%"></picture></a>
-<a href="https://github.com/SahanUday/maze-solver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-maze-solver-dark.svg"><img src="assets/project-maze-solver-light.svg" alt="Autonomous maze solver" width="49%"></picture></a>
-<a href="https://sahanuday.work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-robot-arm-dark.svg"><img src="assets/project-robot-arm-light.svg" alt="Robot arm control" width="49%"></picture></a>
 </p>
 
 <p align="center">
